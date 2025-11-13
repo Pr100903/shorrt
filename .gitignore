@@ -1,0 +1,7 @@
+# Secrets
+.env
+
+# Compiled binaries
+*.exe
+shortener
+pypy
